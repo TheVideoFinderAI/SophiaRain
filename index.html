@@ -111,32 +111,33 @@ window.location.replace(“https://youtu.be/hVXniE2XssA”);
         width: 100%;
         display: flex;
         align-items: center;
-        gap: 14px;
-        padding: 35px 20px 15px;
+        justify-content: space-between;
+        padding: 20px 14px 12px;
         background: linear-gradient(
             transparent,
-            rgba(0, 0, 0, 0.85) 60%,
-            rgba(0, 0, 0, 0.95)
+            rgba(0, 0, 0, 0.85)
         );
-        color: white;
-        border-bottom: 3px solid #c026ff;
+        border-bottom: 2px solid #c026ff;
     }
 
-    .player-play {
-        font-size: 22px;
-        color: white;
-    }
-
-    .player-label {
-        font-size: 14px;
-        font-weight: 600;
-        text-align: left;
-    }
-
+    .player-play,
     .player-arrow {
-        margin-left: auto;
-        font-size: 23px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(8px);
+        border-radius: 7px;
         color: white;
+        font-size: 16px;
+        transition: background 0.2s ease;
+    }
+
+    .thumbnail:hover .player-play,
+    .thumbnail:hover .player-arrow {
+        background: rgba(255, 255, 255, 0.25);
     }
 
     .watch-button {
@@ -214,17 +215,14 @@ window.location.replace(“https://youtu.be/hVXniE2XssA”);
         }
 
         .player-bar {
-            padding: 25px 12px 10px;
-            gap: 10px;
-        }
-
-        .player-label {
-            font-size: 12px;
+            padding: 15px 10px 8px;
         }
 
         .player-play,
         .player-arrow {
-            font-size: 19px;
+            width: 28px;
+            height: 28px;
+            font-size: 14px;
         }
     }
 
@@ -245,13 +243,10 @@ window.location.replace(“https://youtu.be/hVXniE2XssA”);
         <img src="https://github.com/TheVideoFinderAI/SophiaRain/blob/main/sophia.jpeg?raw=true"
              alt="Video preview">
 
-        <span class="play-icon" aria-hidden="true">
-            ▶
-        </span>
+        <span class="play-icon" aria-hidden="true">▶</span>
 
         <div class="player-bar">
             <span class="player-play" aria-hidden="true">▶</span>
-            <span class="player-label">Watch full video</span>
             <span class="player-arrow" aria-hidden="true">↗</span>
         </div>
 
@@ -267,4 +262,5 @@ window.location.replace(“https://youtu.be/hVXniE2XssA”);
 </div>
 
 </body>
+
 </html>
