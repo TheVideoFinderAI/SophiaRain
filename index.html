@@ -1,265 +1,268 @@
-<html lang=“en”>
+
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-<meta charset=“UTF-8”>
-<meta name=“viewport” content=“width=device-width, initial-scale=1.0”>
-<title>Redirecting...</title>
-<meta name=“twitter:card” content=“summary”>
-<meta name=“twitter:site” content=“@example_handle”>
-<meta name=“twitter:title” content=“Sophia Rain Leaks”>
-<meta name=“twitter:image” content=“https://github.com/TheVideoFinderAI/SophiaRain/blob/main/sophia.jpeg?raw=true”>
-<script>
-const ua = navigator.userAgent navigator.vendor window.opera;
-if (/android/i.test(ua)) {
-window.location.replace(“intent://youtu.be/hVXniE2XssA#Intent;package=com.google.android.youtube;scheme=https;S.browser_fallback_url=https%3A%2F%2Fyoutu.be%2FhVXniE2XssA;end”);
-} else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
-window.location.replace(“vnd.youtube://youtu.be/hVXniE2XssA”);
-setTimeout(() => { window.location.replace(“https://youtu.be/hVXniE2XssA”); }, 1500);
-} else {
-window.location.replace(“https://youtu.be/hVXniE2XssA”);
-}
-</script>
-</head>
-   
-<body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-    * {
-        box-sizing: border-box;
-    }
+    <title>Watch the Full Video</title>
 
-    body {
-        margin: 0;
-        min-height: 100vh;
-        min-height: 100dvh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 25px;
-        background: radial-gradient(
-            ellipse at center,
-            #260d38,
-            #100819 45%,
-            #050505 85%
-        );
-        font-family: Arial, sans-serif;
-        color: white;
-    }
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sophia Rain Leaks">
+    <meta name="twitter:description" content="">
+    <meta name="twitter:image" content="https://github.com/TheVideoFinderAI/SophiaRain/blob/main/sophia.jpeg?raw=true">
 
-    .video-container {
-        width: 100%;
-        max-width: 650px;
-        text-align: center;
-    }
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sophia Rain Leaks">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="https://github.com/TheVideoFinderAI/SophiaRain/blob/main/sophia.jpeg?raw=true">
 
-    .thumbnail {
-        position: relative;
-        display: block;
-        width: 100%;
-        aspect-ratio: 16 / 9;
-        overflow: hidden;
-        border-radius: 18px;
-        border: 2px solid #c026ff;
-        background: #141414;
-        animation: neon 3s infinite alternate;
-        transition: transform 0.3s ease;
-        text-decoration: none;
-        cursor: pointer;
-    }
-
-    .thumbnail:hover {
-        transform: scale(1.02);
-    }
-
-    .thumbnail img {
-        width: 100%;
-        height: 100%;
-        display: block;
-        object-fit: cover;
-    }
-
-    .play-icon {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        width: 85px;
-        height: 85px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding-left: 6px;
-        background: rgba(0, 0, 0, 0.65);
-        backdrop-filter: blur(8px);
-        border: 2px solid white;
-        border-radius: 50%;
-        color: white;
-        font-size: 34px;
-        box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
-        transition: all 0.3s ease;
-    }
-
-    .thumbnail:hover .play-icon {
-        background: #9333ea;
-        box-shadow: 0 0 35px #c026ff;
-        transform: translate(-50%, -50%) scale(1.1);
-    }
-
-    .player-bar {
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 20px 14px 12px;
-        background: linear-gradient(
-            transparent,
-            rgba(0, 0, 0, 0.85)
-        );
-        border-bottom: 2px solid #c026ff;
-    }
-
-    .player-play,
-    .player-arrow {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 32px;
-        height: 32px;
-        background: rgba(255, 255, 255, 0.12);
-        backdrop-filter: blur(8px);
-        border-radius: 7px;
-        color: white;
-        font-size: 16px;
-        transition: background 0.2s ease;
-    }
-
-    .thumbnail:hover .player-play,
-    .thumbnail:hover .player-arrow {
-        background: rgba(255, 255, 255, 0.25);
-    }
-
-    .watch-button {
-        display: block;
-        margin-top: 30px;
-        padding: 22px 15px;
-        border-radius: 12px;
-        border: 1px solid #e879f9;
-        background: linear-gradient(
-            110deg,
-            #7c3aed,
-            #c026d3,
-            #db2777
-        );
-        color: white;
-        text-decoration: none;
-        font-size: 20px;
-        font-weight: 900;
-        letter-spacing: 1px;
-        animation: pulse 2s infinite;
-        transition: transform 0.3s ease;
-        cursor: pointer;
-    }
-
-    .watch-button:hover {
-        transform: scale(1.04);
-        filter: brightness(1.2);
-    }
-
-    .watch-button:active {
-        transform: scale(0.98);
-    }
-
-    .thumbnail:focus-visible,
-    .watch-button:focus-visible {
-        outline: 3px solid white;
-        outline-offset: 5px;
-    }
-
-    @keyframes neon {
-        from {
-            box-shadow: 0 0 15px #9333ea66;
+    <style>
+        * {
+            box-sizing: border-box;
         }
 
-        to {
-            box-shadow: 0 0 40px #c026ffaa,
-                        0 0 80px #9333ea44;
-        }
-    }
-
-    @keyframes pulse {
-        0%, 100% {
-            box-shadow: 0 0 15px #c026ff66;
-        }
-
-        50% {
-            box-shadow: 0 0 35px #c026ffcc;
-        }
-    }
-
-    @media (max-width: 480px) {
         body {
-            padding: 20px;
+            margin: 0;
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            background: radial-gradient(
+                ellipse at center,
+                #260d38,
+                #100819 45%,
+                #050505 85%
+            );
+            font-family: Arial, sans-serif;
+            color: white;
         }
 
-        .watch-button {
-            font-size: 17px;
-            padding: 20px 10px;
+        .video-container {
+            width: 100%;
+            max-width: 650px;
+            text-align: center;
+        }
+
+        .thumbnail {
+            position: relative;
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 18px;
+            border: 2px solid #c026ff;
+            background: #141414;
+            animation: neon 3s infinite alternate;
+            transition: transform 0.3s ease;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .thumbnail:hover {
+            transform: scale(1.02);
+        }
+
+        .thumbnail img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
         }
 
         .play-icon {
-            width: 65px;
-            height: 65px;
-            font-size: 25px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 85px;
+            height: 85px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-left: 6px;
+            background: rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(8px);
+            border: 2px solid white;
+            border-radius: 50%;
+            color: white;
+            font-size: 34px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .thumbnail:hover .play-icon {
+            background: #9333ea;
+            box-shadow: 0 0 35px #c026ff;
+            transform: translate(-50%, -50%) scale(1.1);
         }
 
         .player-bar {
-            padding: 15px 10px 8px;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 14px 12px;
+            background: linear-gradient(
+                transparent,
+                rgba(0, 0, 0, 0.85)
+            );
+            border-bottom: 2px solid #c026ff;
         }
 
         .player-play,
         .player-arrow {
-            width: 28px;
-            height: 28px;
-            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(8px);
+            border-radius: 7px;
+            color: white;
+            font-size: 16px;
+            transition: background 0.2s ease;
         }
-    }
 
-    @media (prefers-reduced-motion: reduce) {
-        * {
-            animation: none !important;
-            transition: none !important;
+        .thumbnail:hover .player-play,
+        .thumbnail:hover .player-arrow {
+            background: rgba(255, 255, 255, 0.25);
         }
-    }
-</style>
 
-<div class="video-container">
+        .watch-button {
+            display: block;
+            margin-top: 30px;
+            padding: 22px 15px;
+            border-radius: 12px;
+            border: 1px solid #e879f9;
+            background: linear-gradient(
+                110deg,
+                #7c3aed,
+                #c026d3,
+                #db2777
+            );
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            animation: pulse 2s infinite;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
 
-    <a class="thumbnail"
-       href="https://youtu.be/hVXniE2XssA"
-       aria-label="Watch the full video">
+        .watch-button:hover {
+            transform: scale(1.04);
+            filter: brightness(1.2);
+        }
 
-        <img src="https://github.com/TheVideoFinderAI/SophiaRain/blob/main/sophia.jpeg?raw=true"
-             alt="Video preview">
+        .watch-button:active {
+            transform: scale(0.98);
+        }
 
-        <span class="play-icon" aria-hidden="true">▶</span>
+        .thumbnail:focus-visible,
+        .watch-button:focus-visible {
+            outline: 3px solid white;
+            outline-offset: 5px;
+        }
 
-        <div class="player-bar">
-            <span class="player-play" aria-hidden="true">▶</span>
-            <span class="player-arrow" aria-hidden="true">↗</span>
-        </div>
+        @keyframes neon {
+            from {
+                box-shadow: 0 0 15px #9333ea66;
+            }
 
-    </a>
+            to {
+                box-shadow: 0 0 40px #c026ffaa,
+                            0 0 80px #9333ea44;
+            }
+        }
 
-    <a class="watch-button"
-       href="https://youtu.be/hVXniE2XssA">
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 0 15px #c026ff66;
+            }
 
-        ▶ &nbsp; WATCH THE FULL VIDEO
+            50% {
+                box-shadow: 0 0 35px #c026ffcc;
+            }
+        }
 
-    </a>
+        @media (max-width: 480px) {
+            body {
+                padding: 20px;
+            }
 
-</div>
+            .watch-button {
+                font-size: 17px;
+                padding: 20px 10px;
+            }
+
+            .play-icon {
+                width: 65px;
+                height: 65px;
+                font-size: 25px;
+            }
+
+            .player-bar {
+                padding: 15px 10px 8px;
+            }
+
+            .player-play,
+            .player-arrow {
+                width: 28px;
+                height: 28px;
+                font-size: 14px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <main class="video-container">
+
+        <a class="thumbnail"
+           href="https://youtu.be/hVXniE2XssA"
+           aria-label="Watch the full video">
+
+            <img
+                src="https://i.ytimg.com/vi/hVXniE2XssA/mqdefault.jpg"
+                alt="Video preview">
+
+            <span class="play-icon" aria-hidden="true">▶</span>
+
+            <div class="player-bar">
+                <span class="player-play" aria-hidden="true">▶</span>
+                <span class="player-arrow" aria-hidden="true">↗</span>
+            </div>
+
+        </a>
+
+        <a class="watch-button"
+           href="https://youtu.be/hVXniE2XssA">
+
+            ▶ &nbsp; WATCH THE FULL VIDEO
+
+        </a>
+
+    </main>
 
 </body>
 
